@@ -1,0 +1,2892 @@
+{
+ "pessoas": {
+  "ferreiro": {
+   "nome": "Ferreiro",
+   "feminino": "Ferreira",
+   "figuras": [
+    {
+     "h": 0,
+     "acao": "trabalhar",
+     "ferramenta": "martelo",
+     "leva": 0,
+     "m": 1
+    }
+   ]
+  },
+  "padeiro": {
+   "nome": "Padeiro",
+   "feminino": "Padeira",
+   "figuras": [
+    {
+     "h": 2,
+     "acao": "mexer",
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 3
+    }
+   ]
+  },
+  "farinheiro": {
+   "nome": "Farinheiro",
+   "feminino": "Farinheira",
+   "figuras": [
+    {
+     "h": 4,
+     "acao": "mexer",
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 5
+    }
+   ]
+  },
+  "oleiro": {
+   "nome": "Oleiro",
+   "feminino": "Oleira",
+   "figuras": [
+    {
+     "h": 6,
+     "acao": "mexer",
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 7
+    }
+   ]
+  },
+  "lenhador": {
+   "nome": "Lenhador",
+   "feminino": "Lenhadora",
+   "figuras": [
+    {
+     "h": 8,
+     "acao": "trabalhar",
+     "ferramenta": "machado",
+     "leva": 1,
+     "m": 9
+    }
+   ]
+  },
+  "pescador": {
+   "nome": "Pescador",
+   "feminino": "Pescadora",
+   "figuras": [
+    {
+     "h": 10,
+     "acao": "mexer",
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 11
+    }
+   ]
+  },
+  "cervejeiro": {
+   "nome": "Cervejeiro",
+   "feminino": "Cervejeira",
+   "figuras": [
+    {
+     "h": 12,
+     "acao": "mexer",
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 13
+    }
+   ]
+  },
+  "acougueiro": {
+   "nome": "Açougueiro",
+   "feminino": "Açougueira",
+   "figuras": [
+    {
+     "h": 14,
+     "acao": "trabalhar",
+     "ferramenta": "machadinha",
+     "leva": 0,
+     "m": 15
+    }
+   ]
+  },
+  "curtidor": {
+   "nome": "Curtidor",
+   "feminino": "Curtidora",
+   "figuras": [
+    {
+     "h": 16,
+     "acao": "mexer",
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 17
+    }
+   ]
+  },
+  "tecelao": {
+   "nome": "Tecelão",
+   "feminino": "Tecelã",
+   "figuras": [
+    {
+     "h": 18,
+     "acao": "mexer",
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 19
+    }
+   ]
+  },
+  "boticario": {
+   "nome": "Boticário",
+   "feminino": "Boticária",
+   "figuras": [
+    {
+     "h": 20,
+     "acao": "mexer",
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 21
+    }
+   ]
+  },
+  "apicultor": {
+   "nome": "Apicultor",
+   "feminino": "Apicultora",
+   "figuras": [
+    {
+     "h": 22,
+     "acao": "mexer",
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 23
+    }
+   ]
+  },
+  "fundidor": {
+   "nome": "Fundidor",
+   "feminino": "Fundidora",
+   "figuras": [
+    {
+     "h": 24,
+     "acao": "trabalhar",
+     "ferramenta": "martelo",
+     "leva": 0,
+     "m": 25
+    }
+   ]
+  },
+  "lavrador": {
+   "nome": "Lavrador",
+   "feminino": "Lavradora",
+   "figuras": [
+    {
+     "h": 26,
+     "acao": "trabalhar",
+     "ferramenta": "enxada",
+     "leva": 1,
+     "m": 27
+    }
+   ]
+  },
+  "mercador": {
+   "nome": "Mercador",
+   "feminino": "Mercadora",
+   "figuras": [
+    {
+     "h": 28,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 29
+    }
+   ]
+  },
+  "aldeao": {
+   "nome": "Aldeão",
+   "feminino": "Aldeã",
+   "figuras": [
+    {
+     "h": 30,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 31
+    },
+    {
+     "h": 139,
+     "acao": "beber",
+     "ferramenta": "caneca",
+     "leva": 0,
+     "m": 140
+    }
+   ]
+  },
+  "carregador": {
+   "nome": "Carregador",
+   "feminino": "Carregadora",
+   "figuras": [
+    {
+     "h": 32,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 33
+    }
+   ]
+  },
+  "guarda": {
+   "nome": "Guarda",
+   "figuras": [
+    {
+     "h": 34,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 35
+    }
+   ]
+  },
+  "lu": {
+   "nome": "Lu",
+   "figuras": [
+    {
+     "m": 36,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0
+    }
+   ]
+  },
+  "pedreiro": {
+   "nome": "Pedreiro",
+   "feminino": "Pedreira",
+   "figuras": [
+    {
+     "h": 37,
+     "acao": "trabalhar",
+     "ferramenta": "martelo",
+     "leva": 0,
+     "m": 38
+    }
+   ]
+  },
+  "pedreiro_com_tabua": {
+   "nome": "Pedreiro com tábua",
+   "feminino": "Pedreira com tábua",
+   "figuras": [
+    {
+     "h": 39,
+     "acao": null,
+     "ferramenta": "tabua",
+     "leva": 1,
+     "m": 40
+    }
+   ]
+  },
+  "carregador_com_saco": {
+   "nome": "Carregador com saco",
+   "feminino": "Carregadora com saco",
+   "figuras": [
+    {
+     "h": 41,
+     "acao": null,
+     "ferramenta": "saco",
+     "leva": 1,
+     "m": 42
+    }
+   ]
+  },
+  "pedreiro_abrindo_rua": {
+   "nome": "Pedreiro abrindo rua",
+   "feminino": "Pedreira abrindo rua",
+   "figuras": [
+    {
+     "h": 43,
+     "acao": "trabalhar",
+     "ferramenta": "enxada",
+     "leva": 1,
+     "m": 44
+    }
+   ]
+  },
+  "pedreiro_com_tijolos": {
+   "nome": "Pedreiro com tijolos",
+   "feminino": "Pedreira com tijolos",
+   "figuras": [
+    {
+     "h": 45,
+     "acao": null,
+     "ferramenta": "tijolos",
+     "leva": 1,
+     "m": 46
+    }
+   ]
+  },
+  "carregador_com_tijolos": {
+   "nome": "Carregador com tijolos",
+   "feminino": "Carregadora com tijolos",
+   "figuras": [
+    {
+     "h": 47,
+     "acao": null,
+     "ferramenta": "tijolos",
+     "leva": 1,
+     "m": 48
+    }
+   ]
+  },
+  "lavrador_semeando": {
+   "nome": "Lavrador semeando",
+   "feminino": "Lavradora semeando",
+   "figuras": [
+    {
+     "h": 49,
+     "acao": "semear",
+     "ferramenta": "nenhuma",
+     "leva": 1,
+     "m": 50
+    }
+   ]
+  },
+  "lavrador_regando": {
+   "nome": "Lavrador regando",
+   "feminino": "Lavradora regando",
+   "figuras": [
+    {
+     "h": 51,
+     "acao": "trabalhar",
+     "ferramenta": "regador",
+     "leva": 1,
+     "m": 52
+    }
+   ]
+  },
+  "lavrador_ceifando": {
+   "nome": "Lavrador ceifando",
+   "feminino": "Lavradora ceifando",
+   "figuras": [
+    {
+     "h": 53,
+     "acao": "trabalhar",
+     "ferramenta": "gadanha",
+     "leva": 1,
+     "m": 54
+    }
+   ]
+  },
+  "carregador_com_carrinho": {
+   "nome": "Carregador com carrinho",
+   "feminino": "Carregadora com carrinho",
+   "figuras": [
+    {
+     "h": 55,
+     "acao": null,
+     "ferramenta": "barra",
+     "leva": 1,
+     "m": 56
+    }
+   ]
+  },
+  "cocheiro": {
+   "nome": "Cocheiro",
+   "feminino": "Cocheira",
+   "figuras": [
+    {
+     "h": 57,
+     "acao": null,
+     "ferramenta": "redea",
+     "leva": 1,
+     "m": 58
+    }
+   ]
+  },
+  "marujo": {
+   "nome": "Marujo",
+   "feminino": "Maruja",
+   "figuras": [
+    {
+     "h": 59,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 60
+    },
+    {
+     "h": 61,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 62
+    },
+    {
+     "h": 135,
+     "acao": "beber",
+     "ferramenta": "caneca",
+     "leva": 0,
+     "m": 136
+    },
+    {
+     "h": 137,
+     "acao": "beber",
+     "ferramenta": "caneca",
+     "leva": 0,
+     "m": 138
+    }
+   ]
+  },
+  "morador_com_a_compra": {
+   "nome": "Morador com a compra",
+   "feminino": "Moradora com a compra",
+   "figuras": [
+    {
+     "h": 63,
+     "acao": null,
+     "ferramenta": "barra",
+     "leva": 1,
+     "m": 64
+    },
+    {
+     "h": 65,
+     "acao": null,
+     "ferramenta": "barra",
+     "leva": 1,
+     "m": 66
+    }
+   ]
+  },
+  "mendigo": {
+   "nome": "Mendigo",
+   "feminino": "Mendiga",
+   "figuras": [
+    {
+     "h": 67,
+     "acao": null,
+     "ferramenta": "barra",
+     "leva": 1,
+     "m": 68
+    }
+   ]
+  },
+  "frei": {
+   "nome": "Frei",
+   "feminino": "Irmã",
+   "figuras": [
+    {
+     "h": 69,
+     "acao": "pedir",
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 70
+    }
+   ]
+  },
+  "soldado": {
+   "nome": "Soldado",
+   "feminino": "Soldada",
+   "figuras": [
+    {
+     "h": 71,
+     "acao": "atacar",
+     "ferramenta": "espada",
+     "leva": 1,
+     "m": 72
+    },
+    {
+     "h": 115,
+     "acao": "atacar",
+     "ferramenta": "espada",
+     "leva": 1,
+     "m": 116
+    },
+    {
+     "h": 117,
+     "acao": "atacar",
+     "ferramenta": "espada",
+     "leva": 1,
+     "m": 118
+    }
+   ]
+  },
+  "invasor": {
+   "nome": "Invasor",
+   "feminino": "Invasora",
+   "figuras": [
+    {
+     "h": 73,
+     "acao": "atacar",
+     "ferramenta": "machadinha",
+     "leva": 1,
+     "m": 74
+    }
+   ]
+  },
+  "marujo_com_carga": {
+   "nome": "Marujo com carga",
+   "feminino": "Maruja com carga",
+   "figuras": [
+    {
+     "h": 75,
+     "acao": null,
+     "ferramenta": "barra",
+     "leva": 1,
+     "m": 76
+    },
+    {
+     "h": 77,
+     "acao": null,
+     "ferramenta": "barra",
+     "leva": 1,
+     "m": 78
+    }
+   ]
+  },
+  "besteiro": {
+   "nome": "Besteiro",
+   "feminino": "Besteira",
+   "figuras": [
+    {
+     "h": 79,
+     "acao": "atacar",
+     "ferramenta": "besta",
+     "leva": 1,
+     "m": 80
+    },
+    {
+     "h": 129,
+     "acao": "atacar",
+     "ferramenta": "besta",
+     "leva": 1,
+     "m": 130
+    }
+   ]
+  },
+  "carpinteiro": {
+   "nome": "Carpinteiro",
+   "feminino": "Carpinteira",
+   "figuras": [
+    {
+     "h": 81,
+     "acao": "trabalhar",
+     "ferramenta": "martelo",
+     "leva": 0,
+     "m": 82
+    }
+   ]
+  },
+  "ladrao": {
+   "nome": "Ladrão",
+   "feminino": "Ladra",
+   "figuras": [
+    {
+     "h": 83,
+     "acao": "mexer",
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 84
+    }
+   ]
+  },
+  "ladrao_com_saco": {
+   "nome": "Ladrão com saco",
+   "feminino": "Ladra com saco",
+   "figuras": [
+    {
+     "h": 85,
+     "acao": null,
+     "ferramenta": "saco",
+     "leva": 1,
+     "m": 86
+    }
+   ]
+  },
+  "mineiro": {
+   "nome": "Mineiro",
+   "feminino": "Mineira",
+   "figuras": [
+    {
+     "h": 87,
+     "acao": "trabalhar",
+     "ferramenta": "picareta",
+     "leva": 1,
+     "m": 88
+    }
+   ]
+  },
+  "canteiro": {
+   "nome": "Canteiro",
+   "feminino": "Canteira",
+   "figuras": [
+    {
+     "h": 89,
+     "acao": "trabalhar",
+     "ferramenta": "martelo",
+     "leva": 0,
+     "m": 90
+    }
+   ]
+  },
+  "barreiro": {
+   "nome": "Barreiro",
+   "feminino": "Barreira",
+   "figuras": [
+    {
+     "h": 91,
+     "acao": "trabalhar",
+     "ferramenta": "enxada",
+     "leva": 1,
+     "m": 92
+    }
+   ]
+  },
+  "carvoeiro": {
+   "nome": "Carvoeiro",
+   "feminino": "Carvoeira",
+   "figuras": [
+    {
+     "h": 93,
+     "acao": "trabalhar",
+     "ferramenta": "enxada",
+     "leva": 1,
+     "m": 94
+    }
+   ]
+  },
+  "serrador": {
+   "nome": "Serrador",
+   "feminino": "Serradora",
+   "figuras": [
+    {
+     "h": 95,
+     "acao": "trabalhar",
+     "ferramenta": "machadinha",
+     "leva": 0,
+     "m": 96
+    }
+   ]
+  },
+  "pastor": {
+   "nome": "Pastor",
+   "feminino": "Pastora",
+   "figuras": [
+    {
+     "h": 97,
+     "acao": "mexer",
+     "ferramenta": "cajado",
+     "leva": 1,
+     "m": 98
+    }
+   ]
+  },
+  "vinhateiro": {
+   "nome": "Vinhateiro",
+   "feminino": "Vinhateira",
+   "figuras": [
+    {
+     "h": 99,
+     "acao": "mexer",
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 100
+    }
+   ]
+  },
+  "medico": {
+   "nome": "Médico",
+   "feminino": "Médica",
+   "figuras": [
+    {
+     "h": 101,
+     "acao": "mexer",
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 102
+    }
+   ]
+  },
+  "veleiro": {
+   "nome": "Veleiro",
+   "feminino": "Veleira",
+   "figuras": [
+    {
+     "h": 103,
+     "acao": "mexer",
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 104
+    }
+   ]
+  },
+  "armeiro": {
+   "nome": "Armeiro",
+   "feminino": "Armeira",
+   "figuras": [
+    {
+     "h": 105,
+     "acao": "trabalhar",
+     "ferramenta": "martelo",
+     "leva": 0,
+     "m": 106
+    }
+   ]
+  },
+  "arqueiro": {
+   "nome": "Arqueiro",
+   "feminino": "Arqueira",
+   "figuras": [
+    {
+     "h": 107,
+     "acao": "atacar",
+     "ferramenta": "arco",
+     "leva": 1,
+     "m": 108
+    },
+    {
+     "h": 119,
+     "acao": "atacar",
+     "ferramenta": "arco",
+     "leva": 1,
+     "m": 120
+    }
+   ]
+  },
+  "professor": {
+   "nome": "Professor",
+   "feminino": "Professora",
+   "figuras": [
+    {
+     "h": 109,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 110
+    }
+   ]
+  },
+  "cuidador": {
+   "nome": "Cuidador",
+   "feminino": "Cuidadora",
+   "figuras": [
+    {
+     "h": 111,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 112
+    }
+   ]
+  },
+  "taberneiro": {
+   "nome": "Taberneiro",
+   "feminino": "Taberneira",
+   "figuras": [
+    {
+     "h": 113,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 114
+    }
+   ]
+  },
+  "alfaiate": {
+   "nome": "Alfaiate",
+   "feminino": "Alfaiata",
+   "figuras": [
+    {
+     "h": 121,
+     "acao": "mexer",
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 122
+    }
+   ]
+  },
+  "lanceiro": {
+   "nome": "Lanceiro",
+   "feminino": "Lanceira",
+   "figuras": [
+    {
+     "h": 123,
+     "acao": "atacar",
+     "ferramenta": "lanca",
+     "leva": 1,
+     "m": 124
+    },
+    {
+     "h": 125,
+     "acao": "atacar",
+     "ferramenta": "lanca",
+     "leva": 1,
+     "m": 126
+    },
+    {
+     "h": 127,
+     "acao": "atacar",
+     "ferramenta": "lanca",
+     "leva": 1,
+     "m": 128
+    }
+   ]
+  },
+  "menino": {
+   "nome": "Menino",
+   "feminino": "Menina",
+   "figuras": [
+    {
+     "h": 131,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 132
+    },
+    {
+     "h": 133,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 134
+    }
+   ]
+  },
+  "coletor": {
+   "nome": "Coletor",
+   "feminino": "Coletora",
+   "figuras": [
+    {
+     "h": 141,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 142
+    }
+   ]
+  },
+  "capitao": {
+   "nome": "Capitão",
+   "feminino": "Capitã",
+   "figuras": [
+    {
+     "h": 143,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 144
+    }
+   ]
+  },
+  "nobre_1": {
+   "nome": "Nobre 1",
+   "figuras": [
+    {
+     "h": 145,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 146
+    }
+   ]
+  },
+  "nobre_2": {
+   "nome": "Nobre 2",
+   "figuras": [
+    {
+     "h": 147,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 148
+    }
+   ]
+  },
+  "nobre_3": {
+   "nome": "Nobre 3",
+   "figuras": [
+    {
+     "h": 149,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 150
+    }
+   ]
+  },
+  "nobre_4": {
+   "nome": "Nobre 4",
+   "figuras": [
+    {
+     "h": 151,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 152
+    }
+   ]
+  },
+  "nobre_5": {
+   "nome": "Nobre 5",
+   "figuras": [
+    {
+     "h": 153,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 154
+    }
+   ]
+  },
+  "burgues_1": {
+   "nome": "Burguês 1",
+   "figuras": [
+    {
+     "h": 155,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 156
+    }
+   ]
+  },
+  "burgues_2": {
+   "nome": "Burguês 2",
+   "figuras": [
+    {
+     "h": 157,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 158
+    }
+   ]
+  },
+  "burgues_3": {
+   "nome": "Burguês 3",
+   "figuras": [
+    {
+     "h": 159,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 160
+    }
+   ]
+  },
+  "burgues_4": {
+   "nome": "Burguês 4",
+   "figuras": [
+    {
+     "h": 161,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 162
+    }
+   ]
+  },
+  "burgues_5": {
+   "nome": "Burguês 5",
+   "figuras": [
+    {
+     "h": 163,
+     "acao": null,
+     "ferramenta": "nenhuma",
+     "leva": 0,
+     "m": 164
+    }
+   ]
+  },
+  "menestrel": {
+   "nome": "Menestrel",
+   "figuras": [
+    {
+     "h": 165,
+     "acao": "tocar",
+     "ferramenta": "alaude",
+     "leva": 1,
+     "m": 166
+    }
+   ]
+  },
+  "charameleiro": {
+   "nome": "Charameleiro",
+   "feminino": "Charameleira",
+   "figuras": [
+    {
+     "h": 167,
+     "acao": "tocar",
+     "ferramenta": "charamela",
+     "leva": 1,
+     "m": 168
+    }
+   ]
+  },
+  "pandeirista": {
+   "nome": "Pandeirista",
+   "figuras": [
+    {
+     "h": 169,
+     "acao": "tocar",
+     "ferramenta": "pandeiro",
+     "leva": 1,
+     "m": 170
+    }
+   ]
+  }
+ },
+ "predios": {
+  "casa": {
+   "chave": "casa",
+   "nome": "Casa grande",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Casa grande",
+    "Casa de enxaimel",
+    "Casa grande"
+   ]
+  },
+  "casa_pequena": {
+   "chave": "casab",
+   "nome": "Casa pequena de palha",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Casa pequena de palha",
+    "Casa com telhado de palha",
+    "Casa pequena de palha"
+   ]
+  },
+  "mercador": {
+   "chave": "mercador",
+   "nome": "Casa do mercador",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Casa do mercador",
+    "Casa do mercador",
+    "Casa do mercador"
+   ]
+  },
+  "armazem": {
+   "chave": "armazem",
+   "nome": "Armazém",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Armazém",
+    "Armazém",
+    "Armazém"
+   ]
+  },
+  "taberna": {
+   "chave": "taberna",
+   "nome": "Taberna",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Taberna",
+    "Taberna da Onça",
+    "Taberna"
+   ]
+  },
+  "capela": {
+   "chave": "capela",
+   "nome": "Capela do farol",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Capela do farol",
+    "Capela do farol",
+    "Capela do farol"
+   ]
+  },
+  "barraca": {
+   "chave": "barraca",
+   "nome": "Barraca de feira",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Barraca de feira",
+    "Barraca de feira",
+    "Barraca de feira"
+   ]
+  },
+  "poco": {
+   "chave": "poco",
+   "nome": "Poço",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Poço",
+    "Poço",
+    "Poço"
+   ]
+  },
+  "guindaste": {
+   "chave": "guindaste",
+   "nome": "Guindaste do porto",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 0,
+   "nomes": [
+    "Guindaste do porto",
+    "Guindaste do porto",
+    "Guindaste do porto"
+   ]
+  },
+  "pier": {
+   "chave": "cais",
+   "nome": "Píer de madeira",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 0,
+   "nomes": [
+    "Píer de madeira",
+    "Píer de madeira",
+    "Píer de madeira"
+   ]
+  },
+  "muralha": {
+   "chave": "muro",
+   "nome": "Muralha",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Muralha",
+    "Muralha",
+    "Muralha"
+   ]
+  },
+  "torre": {
+   "chave": "torre",
+   "nome": "Torre de vigia",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Torre de vigia",
+    "Torre de vigia",
+    "Torre de vigia"
+   ]
+  },
+  "carga_no_cais": {
+   "chave": "carga",
+   "nome": "Carga no cais",
+   "nivel": 0,
+   "obra": 0,
+   "africa": 0,
+   "nomes": [
+    "Carga no cais",
+    "Carga no cais",
+    "Carga no cais"
+   ]
+  },
+  "barraca_azul": {
+   "chave": "barracaB",
+   "nome": "Barraca azul",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 0,
+   "nomes": [
+    "Barraca azul",
+    "Barraca azul",
+    "Barraca azul"
+   ]
+  },
+  "forja": {
+   "chave": "forja",
+   "nome": "Forja",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Forja",
+    "Forja",
+    "Forja"
+   ]
+  },
+  "padaria": {
+   "chave": "padaria",
+   "nome": "Padaria",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Padaria",
+    "Padaria",
+    "Padaria"
+   ]
+  },
+  "moinho": {
+   "chave": "moinho",
+   "nome": "Moinho de vento",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Moinho de vento",
+    "Moinho de vento",
+    "Moinho de vento"
+   ]
+  },
+  "olaria": {
+   "chave": "olaria",
+   "nome": "Olaria",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Olaria",
+    "Olaria",
+    "Olaria"
+   ]
+  },
+  "serraria": {
+   "chave": "serraria",
+   "nome": "Serraria",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Serraria",
+    "Serraria",
+    "Serraria"
+   ]
+  },
+  "peixaria": {
+   "chave": "peixaria",
+   "nome": "Casa de pesca",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Casa de pesca",
+    "Casa de pesca",
+    "Casa de pesca"
+   ]
+  },
+  "cervejaria": {
+   "chave": "cervejaria",
+   "nome": "Cervejaria",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Cervejaria",
+    "Cervejaria",
+    "Cervejaria"
+   ]
+  },
+  "acougue": {
+   "chave": "acougue",
+   "nome": "Açougue",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Açougue",
+    "Açougue",
+    "Açougue"
+   ]
+  },
+  "curtume": {
+   "chave": "curtume",
+   "nome": "Curtume",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Curtume",
+    "Curtume",
+    "Curtume"
+   ]
+  },
+  "tecelagem": {
+   "chave": "tecelagem",
+   "nome": "Tecelagem",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Tecelagem",
+    "Tecelagem",
+    "Tecelagem"
+   ]
+  },
+  "botica": {
+   "chave": "botica",
+   "nome": "Botica",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Botica",
+    "Botica",
+    "Botica"
+   ]
+  },
+  "apiario": {
+   "chave": "apiario",
+   "nome": "Apiário (casa do mel)",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Apiário (casa do mel)",
+    "Apiário (casa do mel)",
+    "Apiário"
+   ]
+  },
+  "fundicao": {
+   "chave": "fundicao",
+   "nome": "Fundição",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Fundição",
+    "Fundição",
+    "Fundição"
+   ]
+  },
+  "praca": {
+   "chave": "praca",
+   "nome": "Praça de eventos",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 0,
+   "nomes": [
+    "Praça de eventos",
+    "Praça de eventos",
+    "Praça de eventos"
+   ]
+  },
+  "guilda_construtores": {
+   "chave": "guilda",
+   "nome": "Guilda dos Construtores",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Guilda dos Construtores",
+    "Guilda dos Construtores",
+    "Guilda dos Construtores"
+   ]
+  },
+  "escritorio": {
+   "chave": "escritorio",
+   "nome": "Escritório",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Escritório",
+    "Escritório",
+    "Escritório"
+   ]
+  },
+  "pier_reforcado": {
+   "chave": "cais2",
+   "nome": "Píer reforçado",
+   "nivel": 0,
+   "obra": 0,
+   "africa": 0,
+   "nomes": [
+    "Píer reforçado",
+    "Píer reforçado",
+    "Píer reforçado"
+   ]
+  },
+  "pier_de_pedra": {
+   "chave": "cais3",
+   "nome": "Píer de pedra",
+   "nivel": 0,
+   "obra": 0,
+   "africa": 0,
+   "nomes": [
+    "Píer de pedra",
+    "Píer de pedra",
+    "Píer de pedra"
+   ]
+  },
+  "prefeitura": {
+   "chave": "prefeitura",
+   "nome": "Prefeitura",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Prefeitura",
+    "Prefeitura",
+    "Prefeitura"
+   ]
+  },
+  "braco_do_guindaste": {
+   "chave": "gruaT",
+   "nome": "Braço do guindaste",
+   "nivel": 0,
+   "obra": 0,
+   "africa": 0,
+   "nomes": [
+    "Braço do guindaste",
+    "Braço do guindaste",
+    "Braço do guindaste"
+   ]
+  },
+  "banco": {
+   "chave": "banco",
+   "nome": "Banco",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Banco",
+    "Banco",
+    "Banco"
+   ]
+  },
+  "muralha_com_escada": {
+   "chave": "escadaM",
+   "nome": "Muralha com escada",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Muralha com escada",
+    "Muralha com escada",
+    "Muralha com escada"
+   ]
+  },
+  "portao": {
+   "chave": "portao",
+   "nome": "Portão da cidade",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Portão da cidade",
+    "Portão da cidade",
+    "Portão da cidade"
+   ]
+  },
+  "palicada": {
+   "chave": "palica",
+   "nome": "Paliçada",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Paliçada",
+    "Paliçada",
+    "Paliçada"
+   ]
+  },
+  "portao_de_madeira": {
+   "chave": "portaop",
+   "nome": "Portão de madeira",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Portão de madeira",
+    "Portão de madeira",
+    "Portão de madeira"
+   ]
+  },
+  "celeiro": {
+   "chave": "celeiro",
+   "nome": "Celeiro",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Celeiro",
+    "Celeiro",
+    "Celeiro"
+   ]
+  },
+  "escola": {
+   "chave": "escola",
+   "nome": "Escola",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Escola",
+    "Escola",
+    "Escola"
+   ]
+  },
+  "orfanato": {
+   "chave": "orfanato",
+   "nome": "Orfanato",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Orfanato",
+    "Orfanato",
+    "Orfanato"
+   ]
+  },
+  "quartel": {
+   "chave": "quartel",
+   "nome": "Quartel",
+   "nivel": 1,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Quartel",
+    "Quartel",
+    "Quartel"
+   ]
+  },
+  "trabuco_do_porto": {
+   "chave": "canhao",
+   "nome": "Trabuco do porto",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 0,
+   "nomes": [
+    "Trabuco do porto",
+    "Trabuco do porto",
+    "Trabuco do porto"
+   ]
+  },
+  "pasto": {
+   "chave": "pasto",
+   "nome": "Criação de animais",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Criação de animais",
+    "Criação de animais",
+    "Criação de animais"
+   ]
+  },
+  "fazenda": {
+   "chave": "fazenda",
+   "nome": "Fazenda",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Fazenda",
+    "Fazenda",
+    "Fazenda"
+   ]
+  },
+  "carpintaria": {
+   "chave": "carpintaria",
+   "nome": "Carpintaria",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Carpintaria",
+    "Carpintaria",
+    "Carpintaria"
+   ]
+  },
+  "mina": {
+   "chave": "mina",
+   "nome": "Mina de ferro",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Mina de ferro",
+    "Mina de ferro",
+    "Mina de ferro"
+   ]
+  },
+  "pedreira": {
+   "chave": "pedreira",
+   "nome": "Pedreira",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Pedreira",
+    "Pedreira",
+    "Pedreira"
+   ]
+  },
+  "barreiro": {
+   "chave": "barreiro",
+   "nome": "Poço de argila",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Poço de argila",
+    "Poço de argila",
+    "Poço de argila"
+   ]
+  },
+  "lenhador": {
+   "chave": "lenhador",
+   "nome": "Casa do lenhador",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Casa do lenhador",
+    "Casa do lenhador",
+    "Casa do lenhador"
+   ]
+  },
+  "carvoaria": {
+   "chave": "carvoaria",
+   "nome": "Carvoaria",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Carvoaria",
+    "Carvoaria",
+    "Carvoaria"
+   ]
+  },
+  "sanatorio": {
+   "chave": "sanatorio",
+   "nome": "Sanatório",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Sanatório",
+    "Sanatório",
+    "Sanatório"
+   ]
+  },
+  "vinicola": {
+   "chave": "vinicola",
+   "nome": "Vinícola",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Vinícola",
+    "Vinícola",
+    "Vinícola"
+   ]
+  },
+  "estaleiro": {
+   "chave": "estaleiro",
+   "nome": "Estaleiro",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Estaleiro",
+    "Estaleiro",
+    "Estaleiro"
+   ]
+  },
+  "velaria": {
+   "chave": "velaria",
+   "nome": "Velaria",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Velaria",
+    "Velaria",
+    "Velaria"
+   ]
+  },
+  "armaria": {
+   "chave": "armaria",
+   "nome": "Armaria",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Armaria",
+    "Armaria",
+    "Armaria"
+   ]
+  },
+  "arsenal": {
+   "chave": "arsenal",
+   "nome": "Arsenal",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Arsenal",
+    "Arsenal",
+    "Arsenal"
+   ]
+  },
+  "alfaiataria": {
+   "chave": "alfaiataria",
+   "nome": "Alfaiataria",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 1,
+   "nomes": [
+    "Alfaiataria",
+    "Alfaiataria",
+    "Alfaiataria"
+   ]
+  },
+  "forca": {
+   "chave": "forca",
+   "nome": "Forca",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 0,
+   "nomes": [
+    "Forca",
+    "Forca",
+    "Forca"
+   ]
+  },
+  "mercado_coberto": {
+   "chave": "mercado3",
+   "nome": "Mercado coberto",
+   "nivel": 0,
+   "obra": 0,
+   "africa": 0,
+   "nomes": [
+    "Mercado coberto"
+   ]
+  },
+  "mercado": {
+   "chave": "mercado",
+   "nome": "Mercado",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 0,
+   "nomes": [
+    "Mercado",
+    "Mercado",
+    "Mercado"
+   ]
+  },
+  "mercado_de_bancas": {
+   "chave": "mercado2",
+   "nome": "Mercado de bancas",
+   "nivel": 0,
+   "obra": 0,
+   "africa": 0,
+   "nomes": [
+    "Mercado de bancas"
+   ]
+  },
+  "cemiterio": {
+   "chave": "cemiterio",
+   "nome": "Cemitério",
+   "nivel": 0,
+   "obra": 1,
+   "africa": 0,
+   "nomes": [
+    "Cemitério",
+    "Cemitério",
+    "Cemitério"
+   ]
+  },
+  "tumulo": {
+   "chave": "tumba",
+   "nome": "Túmulo",
+   "nivel": 0,
+   "obra": 0,
+   "africa": 0,
+   "nomes": [
+    "Túmulo",
+    "Túmulo",
+    "Túmulo"
+   ]
+  },
+  "banho": {
+   "chave": "banho",
+   "nome": "Casa de banho",
+   "nivel": 0,
+   "obra": 0,
+   "africa": 0,
+   "nomes": [
+    "Casa de banho",
+    "Casa de banho",
+    "Casa de banho"
+   ]
+  },
+  "guilda_mercadores": {
+   "chave": "guildam",
+   "nome": "Guilda dos Mercadores",
+   "nivel": 0,
+   "obra": 0,
+   "africa": 0,
+   "nomes": [
+    "Guilda dos Mercadores",
+    "Guilda dos Mercadores",
+    "Guilda dos Mercadores"
+   ]
+  }
+ },
+ "navios": {
+  "barquinho": {
+   "chave": "barco",
+   "nome": "Barquinho de pesca"
+  },
+  "barquinho_com_rede": {
+   "chave": "barcoP",
+   "nome": "Barquinho puxando a rede"
+  },
+  "barca": {
+   "chave": "barca",
+   "nome": "Barca costeira",
+   "parado": "barcaR"
+  },
+  "ligeiro": {
+   "chave": "ligeiro",
+   "nome": "Veleiro ligeiro",
+   "parado": "ligeiroR"
+  },
+  "coca": {
+   "chave": "coca",
+   "nome": "Coca mercante",
+   "parado": "cocaR"
+  },
+  "nau": {
+   "chave": "nau",
+   "nome": "Nau de três mastros",
+   "parado": "nauR"
+  },
+  "gale": {
+   "chave": "guerraP",
+   "nome": "Galé de guerra",
+   "parado": "guerraPR"
+  },
+  "leviata": {
+   "chave": "guerra",
+   "nome": "Leviatã, nau de guerra",
+   "parado": "guerraR"
+  },
+  "trirreme": {
+   "chave": "guerraT",
+   "nome": "Trirreme, galé de três remos",
+   "parado": "guerraTR"
+  },
+  "nau_de_trabucos": {
+   "chave": "guerraB",
+   "nome": "Nau de trabucos",
+   "parado": "guerraBR"
+  }
+ },
+ "bichos": {
+  "boi": {
+   "chave": "boi",
+   "nome": "Boi"
+  },
+  "vaca": {
+   "chave": "vaca",
+   "nome": "Vaca"
+  },
+  "bode": {
+   "chave": "bode",
+   "nome": "Bode"
+  },
+  "cabra": {
+   "chave": "cabra",
+   "nome": "Cabra"
+  },
+  "carneiro": {
+   "chave": "carneiro",
+   "nome": "Carneiro"
+  },
+  "ovelha": {
+   "chave": "ovelha",
+   "nome": "Ovelha"
+  },
+  "galo": {
+   "chave": "galo",
+   "nome": "Galo"
+  },
+  "galinha": {
+   "chave": "galinha",
+   "nome": "Galinha"
+  },
+  "pato": {
+   "chave": "pato",
+   "nome": "Pato"
+  },
+  "pata": {
+   "chave": "pata",
+   "nome": "Pata"
+  },
+  "ganso": {
+   "chave": "gansoM",
+   "nome": "Ganso"
+  },
+  "gansa": {
+   "chave": "gansa",
+   "nome": "Gansa"
+  },
+  "carrinho": {
+   "chave": "carrinho",
+   "tracao": 1,
+   "nome": "Carrinho de mão"
+  },
+  "burro": {
+   "chave": "burro",
+   "tracao": 1,
+   "nome": "Burro de carga"
+  },
+  "boi_de_carga": {
+   "chave": "boi",
+   "tracao": 1,
+   "nome": "Boi de carga"
+  },
+  "carroca": {
+   "chave": "carro",
+   "tracao": 1,
+   "nome": "Carroça"
+  }
+ },
+ "natureza": {
+  "pinheiro": {
+   "chave": "pinheiro",
+   "nome": "Pinheiro"
+  },
+  "arvore": {
+   "chave": "arvore",
+   "nome": "Árvore"
+  },
+  "cerejeira": {
+   "chave": "arvoreF",
+   "nome": "Cerejeira"
+  },
+  "cerca_da_lavoura": {
+   "chave": "lavoura",
+   "nome": "Cerca da lavoura"
+  },
+  "horta": {
+   "chave": "horta",
+   "nome": "Horta"
+  },
+  "cerca": {
+   "chave": "cerca",
+   "nome": "Cerca"
+  },
+  "arvore_outono": {
+   "chave": "arvoreO",
+   "nome": "Árvore no outono"
+  },
+  "arvore_inverno": {
+   "chave": "arvoreN",
+   "nome": "Árvore no inverno"
+  },
+  "trigo_fase_1": {
+   "chave": "fil0",
+   "nome": "Trigo, fase 1"
+  },
+  "trigo_fase_2": {
+   "chave": "fil1",
+   "nome": "Trigo, fase 2"
+  },
+  "trigo_fase_3": {
+   "chave": "fil2",
+   "nome": "Trigo, fase 3"
+  },
+  "trigo_fase_4": {
+   "chave": "fil3",
+   "nome": "Trigo, fase 4"
+  },
+  "trigo_fase_5": {
+   "chave": "fil4",
+   "nome": "Trigo, fase 5"
+  },
+  "trigo_fase_6": {
+   "chave": "fil5",
+   "nome": "Trigo, fase 6"
+  },
+  "trigo_fase_7": {
+   "chave": "fil6",
+   "nome": "Trigo, fase 7"
+  },
+  "trigo_fase_8": {
+   "chave": "fil7",
+   "nome": "Trigo, fase 8"
+  },
+  "trigo_fase_9": {
+   "chave": "fil8",
+   "nome": "Trigo, fase 9"
+  },
+  "linho_fase_1": {
+   "chave": "linho4",
+   "grupo": "CULT2",
+   "r": 3.6,
+   "nome": "Linho, fase 1"
+  },
+  "linho_fase_2": {
+   "chave": "linho5",
+   "grupo": "CULT2",
+   "r": 3.6,
+   "nome": "Linho, fase 2"
+  },
+  "linho_fase_3": {
+   "chave": "linho6",
+   "grupo": "CULT2",
+   "r": 3.6,
+   "nome": "Linho, fase 3"
+  },
+  "linho_fase_4": {
+   "chave": "linho7",
+   "grupo": "CULT2",
+   "r": 3.6,
+   "nome": "Linho, fase 4"
+  },
+  "linho_fase_5": {
+   "chave": "linho8",
+   "grupo": "CULT2",
+   "r": 3.6,
+   "nome": "Linho, fase 5"
+  },
+  "legumes_fase_1": {
+   "chave": "legumes4",
+   "grupo": "CULT2",
+   "r": 3.6,
+   "nome": "Legumes, fase 1"
+  },
+  "legumes_fase_2": {
+   "chave": "legumes5",
+   "grupo": "CULT2",
+   "r": 3.6,
+   "nome": "Legumes, fase 2"
+  },
+  "legumes_fase_3": {
+   "chave": "legumes6",
+   "grupo": "CULT2",
+   "r": 3.6,
+   "nome": "Legumes, fase 3"
+  },
+  "legumes_fase_4": {
+   "chave": "legumes7",
+   "grupo": "CULT2",
+   "r": 3.6,
+   "nome": "Legumes, fase 4"
+  },
+  "legumes_fase_5": {
+   "chave": "legumes8",
+   "grupo": "CULT2",
+   "r": 3.6,
+   "nome": "Legumes, fase 5"
+  },
+  "uva_fase_1": {
+   "chave": "uva4",
+   "grupo": "CULT2",
+   "r": 3.6,
+   "nome": "Uva, fase 1"
+  },
+  "uva_fase_2": {
+   "chave": "uva5",
+   "grupo": "CULT2",
+   "r": 3.6,
+   "nome": "Uva, fase 2"
+  },
+  "uva_fase_3": {
+   "chave": "uva6",
+   "grupo": "CULT2",
+   "r": 3.6,
+   "nome": "Uva, fase 3"
+  },
+  "uva_fase_4": {
+   "chave": "uva7",
+   "grupo": "CULT2",
+   "r": 3.6,
+   "nome": "Uva, fase 4"
+  },
+  "uva_fase_5": {
+   "chave": "uva8",
+   "grupo": "CULT2",
+   "r": 3.6,
+   "nome": "Uva, fase 5"
+  },
+  "cisterna_rasa": {
+   "chave": "cisterna0",
+   "grupo": "PECA",
+   "nome": "Cisterna rasa"
+  },
+  "cisterna_pela_metade": {
+   "chave": "cisterna1",
+   "grupo": "PECA",
+   "nome": "Cisterna pela metade"
+  },
+  "cisterna_cheia": {
+   "chave": "cisterna2",
+   "grupo": "PECA",
+   "nome": "Cisterna cheia"
+  },
+  "cerca_de_madeira": {
+   "chave": "cerca0",
+   "grupo": "PECA",
+   "nome": "Cerca de madeira"
+  },
+  "cerca_de_madeira_virada": {
+   "chave": "cerca1",
+   "grupo": "PECA",
+   "nome": "Cerca de madeira virada"
+  },
+  "cocho_vazio": {
+   "chave": "cocho0",
+   "grupo": "PECA",
+   "nome": "Cocho vazio"
+  },
+  "cocho_cheio": {
+   "chave": "cocho1",
+   "grupo": "PECA",
+   "nome": "Cocho cheio"
+  }
+ },
+ "estatuas": {
+  "onca_dourada": {
+   "chave": "mon0",
+   "nome": "Onça Dourada"
+  },
+  "colmeia_dourada": {
+   "chave": "mon1",
+   "nome": "Colmeia Dourada"
+  },
+  "picareta_dourada": {
+   "chave": "mon2",
+   "nome": "Picareta Dourada"
+  },
+  "anfora_dourada": {
+   "chave": "mon3",
+   "nome": "Ânfora Dourada"
+  },
+  "peixe_dourado": {
+   "chave": "mon4",
+   "nome": "Peixe Dourado"
+  },
+  "barco_dourado": {
+   "chave": "mon5",
+   "nome": "Barco Dourado"
+  },
+  "bode_dourado": {
+   "chave": "mon6",
+   "nome": "Bode Dourado"
+  },
+  "arco_e_flechas_dourados": {
+   "chave": "mon7",
+   "nome": "Arco e Flechas Dourados"
+  },
+  "tunica_dourada": {
+   "chave": "mon8",
+   "nome": "Túnica Dourada"
+  },
+  "trigo_dourado": {
+   "chave": "mon9",
+   "nome": "Trigo Dourado"
+  },
+  "boi_dourado": {
+   "chave": "mon10",
+   "nome": "Boi Dourado"
+  },
+  "carneiro_dourado": {
+   "chave": "mon11",
+   "nome": "Carneiro Dourado"
+  },
+  "novelo_dourado": {
+   "chave": "mon12",
+   "nome": "Novelo Dourado"
+  },
+  "baoba_dourado": {
+   "chave": "mon13",
+   "nome": "Baobá Dourado"
+  },
+  "espada_dourada": {
+   "chave": "mon14",
+   "nome": "Espada Dourada"
+  },
+  "pote_de_mel_dourado": {
+   "chave": "mon15",
+   "nome": "Pote de Mel Dourado"
+  },
+  "escudo_e_lancas_dourados": {
+   "chave": "mon16",
+   "nome": "Escudo e Lanças Dourados"
+  },
+  "uvas_douradas": {
+   "chave": "mon17",
+   "nome": "Uvas Douradas"
+  },
+  "anzol_dourado": {
+   "chave": "mon18",
+   "nome": "Anzol Dourado"
+  },
+  "cesta_de_legumes_dourada": {
+   "chave": "mon19",
+   "nome": "Cesta de Legumes Dourada"
+  }
+ },
+ "cerco": {
+  "tenda": {
+   "chave": "tenda",
+   "grupo": "CERCO",
+   "r": 3.4,
+   "nome": "Tenda"
+  },
+  "tenda_do_comandante": {
+   "chave": "tendaV",
+   "grupo": "CERCO",
+   "r": 6.4,
+   "nome": "Tenda do comandante"
+  },
+  "fogueira": {
+   "chave": "fogueira",
+   "grupo": "CERCO",
+   "r": 2.4,
+   "nome": "Fogueira"
+  },
+  "pedras": {
+   "chave": "pedras",
+   "grupo": "CERCO",
+   "r": 1.2,
+   "nome": "Pedras"
+  },
+  "ariete": {
+   "chave": "ariete",
+   "grupo": "CERCO",
+   "r": 4,
+   "nome": "Aríete"
+  },
+  "trabuco_tempo_1": {
+   "chave": "trab0",
+   "grupo": "CERCO",
+   "r": 7,
+   "nome": "Trabuco, tempo 1"
+  },
+  "trabuco_tempo_2": {
+   "chave": "trab1",
+   "grupo": "CERCO",
+   "r": 7,
+   "nome": "Trabuco, tempo 2"
+  },
+  "trabuco_tempo_3": {
+   "chave": "trab2",
+   "grupo": "CERCO",
+   "r": 7,
+   "nome": "Trabuco, tempo 3"
+  },
+  "trabuco_tempo_4": {
+   "chave": "trab3",
+   "grupo": "CERCO",
+   "r": 7,
+   "nome": "Trabuco, tempo 4"
+  },
+  "trabuco_tempo_5": {
+   "chave": "trab4",
+   "grupo": "CERCO",
+   "r": 7,
+   "nome": "Trabuco, tempo 5"
+  },
+  "trabuco_tempo_6": {
+   "chave": "trab5",
+   "grupo": "CERCO",
+   "r": 7,
+   "nome": "Trabuco, tempo 6"
+  },
+  "torre_de_cerco_lado_1": {
+   "chave": "torrem0",
+   "grupo": "CERCO",
+   "r": 4.6,
+   "nome": "Torre de cerco, lado 1"
+  },
+  "torre_de_cerco_lado_2": {
+   "chave": "torrem1",
+   "grupo": "CERCO",
+   "r": 4.6,
+   "nome": "Torre de cerco, lado 2"
+  },
+  "torre_de_cerco_lado_3": {
+   "chave": "torrem2",
+   "grupo": "CERCO",
+   "r": 4.6,
+   "nome": "Torre de cerco, lado 3"
+  },
+  "torre_de_cerco_lado_4": {
+   "chave": "torrem3",
+   "grupo": "CERCO",
+   "r": 4.6,
+   "nome": "Torre de cerco, lado 4"
+  },
+  "balista_lado_1": {
+   "chave": "balista0",
+   "grupo": "CERCO",
+   "r": 1.7,
+   "nome": "Balista, lado 1"
+  },
+  "balista_lado_2": {
+   "chave": "balista1",
+   "grupo": "CERCO",
+   "r": 1.7,
+   "nome": "Balista, lado 2"
+  },
+  "balista_lado_3": {
+   "chave": "balista2",
+   "grupo": "CERCO",
+   "r": 1.7,
+   "nome": "Balista, lado 3"
+  },
+  "balista_lado_4": {
+   "chave": "balista3",
+   "grupo": "CERCO",
+   "r": 1.7,
+   "nome": "Balista, lado 4"
+  },
+  "flamula": {
+   "chave": "faixa",
+   "grupo": "CERCO",
+   "r": 4.2,
+   "nome": "Flâmula"
+  },
+  "muro_rachado_lado_1": {
+   "chave": "muroT0",
+   "grupo": "CERCO",
+   "r": 5.4,
+   "nome": "Muro rachado, lado 1"
+  },
+  "muro_rachado_lado_2": {
+   "chave": "muroT1",
+   "grupo": "CERCO",
+   "r": 5.4,
+   "nome": "Muro rachado, lado 2"
+  },
+  "muro_rachado_lado_3": {
+   "chave": "muroT2",
+   "grupo": "CERCO",
+   "r": 5.4,
+   "nome": "Muro rachado, lado 3"
+  },
+  "muro_rachado_lado_4": {
+   "chave": "muroT3",
+   "grupo": "CERCO",
+   "r": 5.4,
+   "nome": "Muro rachado, lado 4"
+  },
+  "muro_desmoronado_lado_1": {
+   "chave": "muroR0",
+   "grupo": "CERCO",
+   "r": 5.4,
+   "nome": "Muro desmoronado, lado 1"
+  },
+  "muro_desmoronado_lado_2": {
+   "chave": "muroR1",
+   "grupo": "CERCO",
+   "r": 5.4,
+   "nome": "Muro desmoronado, lado 2"
+  },
+  "muro_desmoronado_lado_3": {
+   "chave": "muroR2",
+   "grupo": "CERCO",
+   "r": 5.4,
+   "nome": "Muro desmoronado, lado 3"
+  },
+  "muro_desmoronado_lado_4": {
+   "chave": "muroR3",
+   "grupo": "CERCO",
+   "r": 5.4,
+   "nome": "Muro desmoronado, lado 4"
+  },
+  "palicada_quebrada_lado_1": {
+   "chave": "palicaR0",
+   "grupo": "CERCO",
+   "r": 5.4,
+   "nome": "Paliçada quebrada, lado 1"
+  },
+  "palicada_quebrada_lado_2": {
+   "chave": "palicaR1",
+   "grupo": "CERCO",
+   "r": 5.4,
+   "nome": "Paliçada quebrada, lado 2"
+  },
+  "palicada_quebrada_lado_3": {
+   "chave": "palicaR2",
+   "grupo": "CERCO",
+   "r": 5.4,
+   "nome": "Paliçada quebrada, lado 3"
+  },
+  "palicada_quebrada_lado_4": {
+   "chave": "palicaR3",
+   "grupo": "CERCO",
+   "r": 5.4,
+   "nome": "Paliçada quebrada, lado 4"
+  },
+  "trabuco_na_plataforma_tempo_1": {
+   "chave": "tbp0",
+   "grupo": "CERCO",
+   "r": 7,
+   "nome": "Trabuco na plataforma, tempo 1"
+  },
+  "trabuco_na_plataforma_tempo_2": {
+   "chave": "tbp1",
+   "grupo": "CERCO",
+   "r": 7,
+   "nome": "Trabuco na plataforma, tempo 2"
+  },
+  "trabuco_na_plataforma_tempo_3": {
+   "chave": "tbp2",
+   "grupo": "CERCO",
+   "r": 7,
+   "nome": "Trabuco na plataforma, tempo 3"
+  },
+  "trabuco_na_plataforma_tempo_4": {
+   "chave": "tbp3",
+   "grupo": "CERCO",
+   "r": 7,
+   "nome": "Trabuco na plataforma, tempo 4"
+  },
+  "trabuco_na_plataforma_tempo_5": {
+   "chave": "tbp4",
+   "grupo": "CERCO",
+   "r": 7,
+   "nome": "Trabuco na plataforma, tempo 5"
+  },
+  "trabuco_na_plataforma_tempo_6": {
+   "chave": "tbp5",
+   "grupo": "CERCO",
+   "r": 7,
+   "nome": "Trabuco na plataforma, tempo 6"
+  },
+  "torre_de_pedra_com_balista": {
+   "chave": "torreA",
+   "grupo": "CERCO",
+   "r": 7,
+   "nome": "Torre de pedra com balista"
+  },
+  "torre_de_madeira_com_balista": {
+   "chave": "torreM",
+   "grupo": "CERCO",
+   "r": 6,
+   "nome": "Torre de madeira com balista"
+  },
+  "molhe_de_pedra_curto": {
+   "chave": "caisN",
+   "grupo": "CERCO",
+   "r": 6.5,
+   "nome": "Molhe de pedra curto"
+  },
+  "molhe_de_pedra_longo": {
+   "chave": "caisS",
+   "grupo": "CERCO",
+   "r": 6.5,
+   "nome": "Molhe de pedra longo"
+  },
+  "tenda_azul": {
+   "chave": "tendaA",
+   "grupo": "CERCO",
+   "r": 3.4,
+   "nome": "Tenda azul"
+  },
+  "estacas": {
+   "chave": "estacas",
+   "grupo": "CERCO",
+   "r": 3.4,
+   "nome": "Estacas"
+  },
+  "armas": {
+   "chave": "armas",
+   "grupo": "CERCO",
+   "r": 2.6,
+   "nome": "Armas"
+  },
+  "mantimentos": {
+   "chave": "mantim",
+   "grupo": "CERCO",
+   "r": 2.6,
+   "nome": "Mantimentos"
+  }
+ },
+ "icones": {
+  "trigo": {
+   "chave": "trigo",
+   "nome": "Trigo"
+  },
+  "farinha": {
+   "chave": "farinha",
+   "nome": "Farinha"
+  },
+  "pao": {
+   "chave": "pão",
+   "nome": "Pão"
+  },
+  "peixe": {
+   "chave": "peixe",
+   "nome": "Peixe"
+  },
+  "carne": {
+   "chave": "carne",
+   "nome": "Carne"
+  },
+  "mel": {
+   "chave": "mel",
+   "nome": "Mel"
+  },
+  "cerveja": {
+   "chave": "cerveja",
+   "nome": "Cerveja"
+  },
+  "tabuas": {
+   "chave": "tábuas",
+   "nome": "Tábuas"
+  },
+  "vasos": {
+   "chave": "vasos",
+   "nome": "Vasos"
+  },
+  "couro": {
+   "chave": "couro",
+   "nome": "Couro"
+  },
+  "tecido": {
+   "chave": "tecido",
+   "nome": "Tecido"
+  },
+  "lingotes": {
+   "chave": "lingotes",
+   "nome": "Lingotes"
+  },
+  "ferramentas": {
+   "chave": "ferramentas",
+   "nome": "Ferramentas"
+  },
+  "remedio": {
+   "chave": "remédio",
+   "nome": "Remédio"
+  },
+  "ouro": {
+   "chave": "ouro",
+   "nome": "Ouro"
+  },
+  "martelo": {
+   "chave": "martelo",
+   "nome": "Martelo"
+  },
+  "livro": {
+   "chave": "livro",
+   "nome": "Livro"
+  },
+  "leme": {
+   "chave": "leme",
+   "nome": "Leme"
+  },
+  "escudo": {
+   "chave": "escudo",
+   "nome": "Escudo"
+  },
+  "pena": {
+   "chave": "pena",
+   "nome": "Pena"
+  },
+  "gente": {
+   "chave": "gente",
+   "nome": "Gente"
+  },
+  "tijolos": {
+   "chave": "tijolos",
+   "nome": "Tijolos"
+  },
+  "pedra": {
+   "chave": "pedra",
+   "nome": "Pedra"
+  },
+  "telhas": {
+   "chave": "telhas",
+   "nome": "Telhas"
+  },
+  "pregos": {
+   "chave": "pregos",
+   "nome": "Pregos"
+  },
+  "linho": {
+   "chave": "linho",
+   "nome": "Linho"
+  },
+  "la": {
+   "chave": "lã",
+   "nome": "Lã"
+  },
+  "gado": {
+   "chave": "gado",
+   "nome": "Gado"
+  },
+  "peles": {
+   "chave": "peles",
+   "nome": "Peles"
+  },
+  "ovos": {
+   "chave": "ovos",
+   "nome": "Ovos"
+  },
+  "queijo": {
+   "chave": "queijo",
+   "nome": "Queijo"
+  },
+  "legumes": {
+   "chave": "legumes",
+   "nome": "Legumes"
+  },
+  "carrinhos": {
+   "chave": "carrinhos",
+   "nome": "Carrinhos"
+  },
+  "carrocas": {
+   "chave": "carroças",
+   "nome": "Carroças"
+  },
+  "madeira": {
+   "chave": "madeira",
+   "nome": "Madeira"
+  },
+  "carvao": {
+   "chave": "carvão",
+   "nome": "Carvão"
+  },
+  "minerio": {
+   "chave": "minério",
+   "nome": "Minério"
+  },
+  "argila": {
+   "chave": "argila",
+   "nome": "Argila"
+  },
+  "uva": {
+   "chave": "uva",
+   "nome": "Uva"
+  },
+  "vinho": {
+   "chave": "vinho",
+   "nome": "Vinho"
+  },
+  "ervas": {
+   "chave": "ervas",
+   "nome": "Ervas"
+  },
+  "velas": {
+   "chave": "velas",
+   "nome": "Velas"
+  },
+  "espadas_e_lancas": {
+   "chave": "espadas e lanças",
+   "nome": "Espadas e lanças"
+  },
+  "arcos_e_flechas": {
+   "chave": "arcos e flechas",
+   "nome": "Arcos e flechas"
+  },
+  "escudos": {
+   "chave": "escudos",
+   "nome": "Escudos"
+  },
+  "armaduras": {
+   "chave": "armaduras",
+   "nome": "Armaduras"
+  },
+  "balde": {
+   "chave": "balde",
+   "nome": "Balde"
+  },
+  "roupas": {
+   "chave": "roupas",
+   "nome": "Roupas"
+  },
+  "balde_vazio": {
+   "chave": "baldeV",
+   "nome": "Balde vazio"
+  },
+  "lancas": {
+   "chave": "lanças",
+   "nome": "Lanças"
+  },
+  "espadas": {
+   "chave": "espadas",
+   "nome": "Espadas"
+  },
+  "arcos": {
+   "chave": "arcos",
+   "nome": "Arcos"
+  },
+  "bestas": {
+   "chave": "bestas",
+   "nome": "Bestas"
+  },
+  "flechas": {
+   "chave": "flechas",
+   "nome": "Flechas"
+  },
+  "virotes": {
+   "chave": "virotes",
+   "nome": "Virotes"
+  }
+ },
+ "interface": {
+  "mercador": {
+   "nome": "Mercador"
+  },
+  "dinastia": {
+   "nome": "Dinastia"
+  },
+  "economia": {
+   "nome": "Economia"
+  },
+  "barcos": {
+   "nome": "Barcos"
+  },
+  "rotas": {
+   "nome": "Rotas"
+  },
+  "comboios": {
+   "nome": "Comboios"
+  },
+  "expedicao": {
+   "nome": "Expedição"
+  },
+  "guilda": {
+   "nome": "Guilda"
+  },
+  "relogio": {
+   "nome": "Relógio das estações"
+  }
+ },
+ "_figura": {
+  "opcoes": {
+   "cabeca": {
+    "a": "Comum",
+    "b": "Redondo",
+    "c": "Queixo fino"
+   },
+   "acess": {
+    "nenhum": "Nada",
+    "oculos": "Óculos",
+    "argolas": "Argolas",
+    "ambos": "Óculos e argolas"
+   },
+   "cabelo": {
+    "curto": "Curto",
+    "longo": "Longo",
+    "rabo": "Rabo de cavalo",
+    "coque": "Coque",
+    "careca": "Careca"
+   },
+   "barba": {
+    "nenhuma": "Sem barba",
+    "curta": "Curta",
+    "cheia": "Cheia",
+    "bigode": "Bigode"
+   },
+   "chapeu": {
+    "nenhum": "Nenhum",
+    "boina": "Gorro",
+    "pena": "De caçador",
+    "nobre": "De veludo",
+    "palha": "De palha",
+    "lenco": "Lenço",
+    "capuz": "Capuz",
+    "elmo": "Elmo"
+   },
+   "roupa": {
+    "camisa": "Camisa",
+    "colete": "Colete",
+    "tunica": "Túnica",
+    "cota": "Cota de malha",
+    "sobretudo": "Manto de pele",
+    "vestido": "Vestido"
+   },
+   "baixo": {
+    "calca": "Calça",
+    "saia": "Saia",
+    "marujo": "Calça de marinheiro"
+   },
+   "pes": {
+    "sapatilha": "Sapatilha",
+    "sapatos": "Sapatos",
+    "botas": "Botas",
+    "altas": "Botas altas"
+   },
+   "maos": {
+    "nuas": "Sem luvas",
+    "luvas": "Luvas"
+   },
+   "cinto": {
+    "nenhum": "Nenhum",
+    "simples": "Cinto",
+    "bolsa": "Com bolsa"
+   },
+   "costas": {
+    "nenhuma": "Nada",
+    "capa": "Capa",
+    "onca": "Pele de onça",
+    "mochila": "Mochila",
+    "aljava": "Aljava"
+   },
+   "arma": {
+    "nenhuma": "Nada",
+    "espada": "Espada",
+    "maca": "Maça",
+    "machadinha": "Machado de batalha",
+    "martelo": "Martelo",
+    "espadao": "Espada de duas mãos",
+    "machadao": "Machado grande",
+    "marreta": "Martelo de guerra",
+    "alabarda": "Alabarda",
+    "lanca": "Lança",
+    "machado": "Machado de lenhador",
+    "enxada": "Enxada",
+    "besta": "Besta",
+    "alaude": "Alaúde",
+    "charamela": "Charamela",
+    "pandeiro": "Pandeiro",
+    "caneca": "Caneca",
+    "tabua": "Tábua",
+    "cajado": "Cajado",
+    "arco": "Arco",
+    "arcoT": "Arco",
+    "picareta": "Picareta",
+    "gadanha": "Gadanha",
+    "regador": "Regador",
+    "tijolos": "Tijolos",
+    "saco": "Saco",
+    "barra": "Barra",
+    "redea": "Rédea"
+   },
+   "escudo": {
+    "nenhum": "Nenhum",
+    "brasao": "Brasão",
+    "redondo": "Redondo"
+   }
+  },
+  "cores": [
+   "pele",
+   "cabelo",
+   "roupa",
+   "detalhe",
+   "baixo",
+   "botas",
+   "chapeu",
+   "capa"
+  ],
+  "moldes": {
+   "Camponês": "Camponesa",
+   "Lenhador": "Lenhadora",
+   "Ferreiro": "Ferreira",
+   "Guarda": "Guarda",
+   "Lanceiro": "Lanceira",
+   "Nobre": "Nobre",
+   "Bandido": "Bandida",
+   "Caçador": "Caçadora",
+   "Viajante": "Viajante",
+   "Aldeão": "Aldeã",
+   "Cavaleiro": "Cavaleira",
+   "Guerreiro": "Guerreira",
+   "Alabardeiro": "Alabardeira",
+   "Clérigo": "Clériga",
+   "null": "Lu"
+  }
+ }
+}

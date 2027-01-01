@@ -1,0 +1,26 @@
+/* ===== guilda dos mercadores: casarão de tijolo com arcada de pedra, frontão em degraus, balança dourada e catavento de navio ===== */
+const arcoG=(x0,x1,y,z,esp,m)=>{const c=(x0+x1)/2,r=(x1-x0)/2,N=10,T=y+r+.32;for(let i=0;i<N;i++){const a=Math.PI*(1-i/N),b=Math.PI*(1-(i+1)/N),A=[c+Math.cos(a)*r,y+Math.sin(a)*r],B=[c+Math.cos(b)*r,y+Math.sin(b)*r];
+  quad([A[0],A[1],z+esp],[B[0],B[1],z+esp],[B[0],T,z+esp],[A[0],T,z+esp],m);quad([B[0],B[1],z-esp],[A[0],A[1],z-esp],[A[0],T,z-esp],[B[0],T,z-esp],m);quad([A[0],A[1],z-esp],[B[0],B[1],z-esp],[B[0],B[1],z+esp],[A[0],A[1],z+esp],m);
+  viga([A[0],A[1]+.06,z+esp+.03],[B[0],B[1]+.06,z+esp+.03],.16,.09,'ped')}return T},
+ janG=(x,y,z,w,h,a,luz)=>em([x,y,z],a,()=>{box([0,-h-.12,.09],[w+.16,.08,.14],'ped');box([0,h+.1,.05],[w+.14,.1,.09],'ped');quad([-w,-h,.03],[w,-h,.03],[w,h,.03],[-w,h,.03],luz?'luz':'vid');for(const s of[-1,1])viga([s*w,-h,.06],[s*w,h,.06],.12,.1,'ped');viga([0,-h,.06],[0,h,.06],.09,.08,'ped');for(const v of[-.33,.33])viga([-w,h*v,.05],[w,h*v,.05],.04,.04,'ferro')}),
+ balG=(k=1)=>em([0,0,0],0,()=>{viga([0,-.95,0],[0,.5,0],.1,.1,'ouro');esfera([0,.58,0],.12,'ouro',1,6);viga([-.86,.36,0],[.86,.36,0],.09,.09,'ouro');for(const s of[-1,1]){for(const q of[-.24,.24])viga([s*.8,.34,0],[s*.8+q,-.3,0],.028,.028,'ouro');cil([s*.8,-.42,0],.12,.32,.13,'ouro',12)}cil([0,-1.05,0],.34,.2,.12,'ouro',12)},k);
+AS.guildam={l:'Guilda dos Mercadores',c:'Serviço',r:9.2,f(){const W=3.95,zf=2.55,zb=-3.35,zm=(zf+zb)/2,D=(zf-zb)/2;
+ box([0,.13,-.1],[4.75,.13,4],'pedE');box([0,.3,-.35],[4.3,.1,3.35],'ped');
+ /* térreo: parede recuada e arcada na frente */em([0,0,-1.15],0,()=>paredes(.4,W-.05,2.2,2.75,'tij'));box([0,.42,1.75],[W-.05,.04,.85],'ped');
+ const X=[-3.75,-1.25,1.25,3.75];for(const x of X){box([x,.62,zf-.2],[.36,.24,.36],'pedE');cil([x,.85,zf-.2],.27,.24,1.05,'ped',10,0);box([x,1.98,zf-.2],[.34,.09,.34],'ped')}
+ for(let i=0;i<3;i++)arcoG(X[i]+.2,X[i+1]-.2,2.05,zf-.2,.24,'tij');for(const x of X)box([x,2.72,zf-.2],[.22,.67,.24],'tij');
+ for(const s of[-1,1])em([s*3.75,0,1.65],1.5708,()=>arcoG(-.72,.72,2.05,0,.2,'tij'));
+ porta(0,.45,1.08,.72,2,0,'madE');janG(-2.45,1.75,1.07,.5,.62,0,1);janG(2.45,1.75,1.07,.5,.62,0,1);
+ for(const z of[-2.3,-.6])for(const s of[-1,1])janG(s*(W-.05),1.8,z,.4,.58,s*1.5708,z>-1);janG(-1.9,1.8,-3.36,.42,.55,3.1416);janG(1.9,1.8,-3.36,.42,.55,3.1416);
+ /* andar nobre */box([0,3.36,zm+.02],[W+.16,.12,D+.12],'ped');em([0,0,zm],0,()=>paredes(3.45,W,D,2.75,'tij'));
+ for(let i=0;i<5;i++)janG(-3+i*1.5,4.8,zf+.01,.43,.84,0,i%2===0);for(let i=0;i<4;i++)for(const s of[-1,1])janG(s*W,4.75,-2.55+i*1.45,.4,.76,s*1.5708,(i+(s>0?1:0))%2);for(let i=0;i<4;i++)janG(-2.7+i*1.8,4.75,zb-.01,.4,.72,3.1416,i===1);
+ box([0,6.2,zm],[W+.18,.11,D+.14],'ped');
+ em([0,0,zm],0,()=>telhado(6.28,W+.05,D-.28,4,'tel',.3,.02,'tij'));
+ /* frontões em degraus */for(const[z,lz]of[[zf-.12,1],[zb+.12,0]]){const N=6;for(let i=0;i<N;i++){const w=(W+.12)*(1-i/N)-.02,y=6.28+i*.78;box([0,y+.41,z],[w,.41,.2],'tij');for(const s of[-1,1])box([s*(w-.29),y+.88,z],[.36,.065,.28],'ped')}box([0,11.18,z],[.34,.22,.22],'tij');box([0,11.45,z],[.42,.07,.3],'ped');esfera([0,11.72,z],.2,'ouro',1,7);
+  if(lz){for(const x of[-1.75,1.75])janG(x,7.35,z+.2,.32,.5,0,1);cil([0,0,0],0,0,0,'ped',3);em([0,7.75,z+.3],0,()=>{for(let i=0;i<20;i++){const a=i*.31416,b=(i+1)*.31416;viga([Math.cos(a)*1.02,Math.sin(a)*1.02,0],[Math.cos(b)*1.02,Math.sin(b)*1.02,0],.2,.16,'ped');tri([0,0,-.04],[Math.cos(a),Math.sin(a),-.04],[Math.cos(b),Math.sin(b),-.04],[0,0],[1,0],[0,1],'azul')}em([0,.08,.1],0,()=>balG(),.95)});janG(0,9.55,z+.2,.26,.42,0,1)}else for(const x of[-1.2,1.2])janG(x,7.4,z-.2,.3,.45,3.1416)}
+ /* torrinha com o navio dourado */em([0,10.15,zm],0,()=>{box([0,.35,0],[.62,.75,.62],'mad');for(const x of[-.52,.52])for(const z of[-.52,.52])viga([x,1,z],[x,2.05,z],.13,.13,'madE');cil([0,1.35,0],.3,.18,.42,'ouro',10);box([0,2.1,0],[.72,.07,.72],'madE');for(const[a]of[[0],[1.5708],[3.1416],[-1.5708]])em([0,2.15,0],a,()=>tri([-.8,0,.8],[.8,0,.8],[0,1.5,0],[0,0],[1.6,0],[.8,1.7],'ard'));viga([0,3.5,0],[0,4.35,0],.05,.05,'ferro');em([0,4.3,0],.5,()=>{for(let i=0;i<6;i++){const t=(i-2.5)/2.5;box([t*.42,.02+t*t*.1,0],[.09,.09,.05],'ouro')}viga([0,.05,0],[0,.72,0],.04,.04,'ouro');quad([-.02,.18,0],[.36,.24,0],[.3,.62,0],[-.02,.68,0],'ouro');quad([.36,.24,0],[-.02,.18,0],[-.02,.68,0],[.3,.62,0],'ouro')})});
+ chamine(-2.5,6.6,-2.1,2.6,'tij');
+ /* estandartes e, na arcada, a mesa de conferir a carga */for(const x of[-2.25,2.25])em([x,3.15,zf+.12],0,()=>{viga([-.45,.02,.14],[.45,.02,.14],.06,.06,'madE');quad([-.38,-1.25,.16],[.38,-1.25,.16],[.38,0,.16],[-.38,0,.16],'azul');quad([-.38,-1.42,.16],[.38,-1.42,.16],[.38,-1.25,.16],[-.38,-1.25,.16],'ouro');em([0,-.6,.2],0,()=>cil([0,0,0],.17,.17,.02,'ouro',10),1)});
+ for(let i=0;i<2;i++)box([0,.09+i*.13,3.75-i*.3],[1.15,.09,.32],'ped');
+ em([2.5,.1,3.35],0,()=>{box([0,.78,0],[.7,.05,.36],'mad');for(const x of[-.58,.58])box([x,.38,0],[.06,.38,.28],'madE');em([-.15,1.32,0],0,()=>balG(),.42);box([.45,.88,.05],[.17,.06,.2],'vela');for(let i=0;i<4;i++)cil([.15+(i%2)*.11,.83,-.12+(i>>1)*.11],.05,.05,.05+i*.03,'ouro',8)});
+ box([-2.9,.48,3.3],[.38,.36,.36],'mad',.15);box([-2.15,.42,3.45],[.32,.3,.3],'madC',-.2);box([-2.85,1.1,3.3],[.28,.26,.28],'madC',.4);sacoG(-3.6,.12,3.2,.95);sacoG(-3.45,.12,3.65,.8);barril(3.75,.12,3.35,.34,.9)}};

@@ -1,0 +1,9 @@
+/* fotografa uma pessoa: uma linha por direção, um quadro por instante do movimento */
+window.tela_=document.createElement('canvas');tela_.width=tela_.height=246;
+const ESTUDIO=motor(tela_),GUARDA_=new Map,ELENCO=elenco();
+const fPessoa=({fig,acao,quadros,dirs,S,larg,y,chao})=>{const F=Math.round(larg*S),s=Math.max(1,Math.min(3,Math.floor(4096/F)||1)),Q=F*s;tela_.width=tela_.height=Q;const ms=monta(fig,GUARDA_,ESTUDIO),A=mats(fig.cores);ms.forEach(q=>ESTUDIO.pinta(q,A));const c=document.createElement('canvas'),x=c.getContext('2d');c.width=c.height=F;x.imageSmoothingQuality='high';
+  return{pe:[F/2,F*(y<-.5?.81:.72)],lado:F,q:dirs.map(d=>Array.from({length:quadros},(_,i)=>{ESTUDIO.desenha(ms,pose(fig,acao,i/quadros),{az:-d*Math.PI/4,elev:Math.PI/6,larg,w:Q,h:Q,y,chao:fig.arma==='redea'?0:chao});x.clearRect(0,0,F,F);x.drawImage(tela_,0,0,F,F);return c.toDataURL('image/png')}))}};
+const fRetrato=({fig,lado,vira})=>{const s=lado<1300?3:1;tela_.width=tela_.height=lado*s;const ms=monta(fig,GUARDA_,ESTUDIO),A=mats(fig.cores);ms.forEach(q=>ESTUDIO.pinta(q,A));ESTUDIO.desenha(ms,pose({...fig,arma:'nenhuma'},'parado',.2),{az:vira*.42,elev:.12,larg:.72,w:lado*s,h:lado*s,y:-4.25,chao:0});const c=document.createElement('canvas'),x=c.getContext('2d');c.width=c.height=lado;x.imageSmoothingQuality='high';x.drawImage(tela_,0,0,lado,lado);return{pe:[lado/2,lado],lado,q:[[c.toDataURL('image/png')]]}};
+/* figura do elenco ou molde pelo nome, com as trocas pedidas */
+const figura=({i,molde,sexo,troca,cores})=>{const b=i!=null?ELENCO[i][3]:modelo(MOD.find(q=>q[0]===molde||q[1]===molde),sexo);return{...b,...(i==null?{arma:'nenhuma',escudo:'nenhum'}:{}),...troca,cores:{...b.cores,...cores}}};
+const catalogo=()=>({elenco:ELENCO.map(([k,n,s,f,an,arma,anda])=>[k,n,s,an||'',arma||'nenhuma',anda?1:0,f.escudo]),moldes:MOD.map(q=>[q[0],q[1]]),opcoes:OP,cores:Object.keys(COR0)});

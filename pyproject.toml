@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "games-sprites"
+version = "1.0.0"
+description = "Geradores de sprites por código: pessoas, prédios, navios, bichos, ícones e mais."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["playwright>=1.40", "Pillow>=10", "numpy>=1.24", "scipy>=1.10"]
+
+[project.scripts]
+games-sprites = "games_sprites.__main__:main"
+
+[tool.setuptools]
+packages = ["games_sprites", "games_sprites.interface"]
+
+[tool.setuptools.package-data]
+games_sprites = ["catalogo.json", "**/*.js", "oficinas/*.html"]
